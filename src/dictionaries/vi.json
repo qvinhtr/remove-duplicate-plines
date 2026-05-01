@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "Xóa dòng trùng lặp trực tuyến miễn phí",
+    "description": "Xóa các dòng trùng lặp ngay lập tức. Miễn phí, nhanh chóng và không cần đăng ký. Dễ dàng xóa trùng lặp, sắp xếp và xóa khoảng trắng.",
+    "keywords": "xóa dòng trùng lặp, lọc trùng lặp văn bản, xóa dòng trống, sắp xếp theo bảng chữ cái, công cụ xử lý văn bản online, bỏ dòng thừa"
+  },
+  "hero": {
+    "title": "Xóa Dòng Trùng Lặp Trực Tuyến",
+    "subtitle": "Dọn dẹp danh sách của bạn ngay lập tức, xóa trùng lặp, sắp xếp theo bảng chữ cái và định dạng văn bản trực tiếp trong trình duyệt. Nhanh chóng, miễn phí và an toàn."
+  },
+  "remover": {
+    "optionsTitle": "Tùy chọn xử lý",
+    "ignoreCase": "Không phân biệt hoa/thường",
+    "removeEmpty": "Xóa dòng trống",
+    "trimWhitespace": "Xóa khoảng trắng thừa",
+    "sortAlphabetical": "Sắp xếp A-Z",
+    "reverseLines": "Đảo ngược dòng",
+    "inputText": "Văn bản đầu vào",
+    "clearInput": "Xóa đầu vào",
+    "inputPlaceholder": "Dán văn bản của bạn vào đây...",
+    "result": "Kết quả",
+    "copy": "Sao chép",
+    "copied": "Đã sao chép!",
+    "saveTxt": "Lưu file .txt",
+    "outputPlaceholder": "Các dòng duy nhất sẽ xuất hiện ở đây...",
+    "removeDuplicatesBtn": "Xóa Trùng Lặp",
+    "totalLines": "Tổng số dòng",
+    "unique": "Duy nhất",
+    "removed": "Đã xóa"
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "q1": "Công cụ xóa dòng trùng lặp là gì?",
+    "a1": "Đây là một công cụ thao tác văn bản trên nền web được thiết kế để quét văn bản, xác định các dòng lặp lại và loại bỏ chúng, để lại cho bạn một danh sách gọn gàng chỉ chứa các mục duy nhất. Nó cực kỳ hữu ích để dọn dẹp các tệp CSV, dữ liệu nhật ký và danh sách gửi thư.",
+    "q2": "Công cụ này có miễn phí không?",
+    "a2": "Có, công cụ Xóa dòng trùng lặp của chúng tôi hoàn toàn miễn phí sử dụng 100%. Không có phí ẩn, đăng ký hay biểu mẫu đăng ký.",
+    "q3": "Dữ liệu của tôi có bị gửi đến máy chủ không?",
+    "a3": "Không. Tất cả quá trình xử lý văn bản diễn ra hoàn toàn trong trình duyệt web của bạn bằng JavaScript. Dữ liệu của bạn không bao giờ được tải lên, lưu trữ hoặc xử lý trên máy chủ của chúng tôi, đảm bảo quyền riêng tư và bảo mật.",
+    "q4": "Nó có thể xử lý văn bản lớn không?",
+    "a4": "Chắc chắn rồi! Vì nó hoạt động trực tiếp trong trình duyệt của bạn với JavaScript được tối ưu hóa, nó có thể xử lý ngay lập tức các danh sách chứa hàng chục nghìn dòng mà không bị lag hay đóng băng."
+  }
+}

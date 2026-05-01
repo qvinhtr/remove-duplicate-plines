@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "Remove Duplicate Lines Online Free",
+    "description": "Remove duplicate lines instantly online. Free, fast, and no signup required. Easily remove duplicates, sort lines, and trim whitespace.",
+    "keywords": "remove duplicate lines, duplicate line remover, remove empty lines, sort lines alphabetically, text cleaner tool, online text formatter"
+  },
+  "hero": {
+    "title": "Remove Duplicate Lines Online",
+    "subtitle": "Instantly clean up your lists, remove duplicates, sort alphabetically, and format text directly in your browser. Fast, free, and secure."
+  },
+  "remover": {
+    "optionsTitle": "Processing Options",
+    "ignoreCase": "Ignore Case",
+    "removeEmpty": "Remove Empty Lines",
+    "trimWhitespace": "Trim Whitespace",
+    "sortAlphabetical": "Sort A-Z",
+    "reverseLines": "Reverse Lines",
+    "inputText": "Input Text",
+    "clearInput": "Clear Input",
+    "inputPlaceholder": "Paste your text here...",
+    "result": "Result",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "saveTxt": "Save .txt",
+    "outputPlaceholder": "Unique lines will appear here...",
+    "removeDuplicatesBtn": "Remove Duplicates",
+    "totalLines": "Total Lines",
+    "unique": "Unique",
+    "removed": "Removed"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "What is a duplicate line remover?",
+    "a1": "It is a web-based text manipulation tool designed to scan your provided text, identify repeating lines, and eliminate them, leaving you with a clean list of only unique entries. It's incredibly useful for cleaning up CSV files, log data, and mailing lists.",
+    "q2": "Is this tool free?",
+    "a2": "Yes, our Remove Duplicate Lines tool is 100% free to use. There are no hidden fees, subscriptions, or signup forms required.",
+    "q3": "Is my data sent to a server?",
+    "a3": "No. All text processing happens strictly within your web browser using JavaScript. Your data is never uploaded, stored, or processed on our servers, ensuring your privacy and security.",
+    "q4": "Can it handle large texts?",
+    "a4": "Absolutely! Because it operates directly in your browser with optimized JavaScript, it can instantly process lists containing tens of thousands of lines without lag or freezing."
+  }
+}
