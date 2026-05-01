@@ -17,14 +17,17 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const resolvedParams = await params;
   const lang = resolvedParams.lang as 'en' | 'vi';
   const dict = getDictionary(lang);
-  
+
   const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://removeduplicatelines.online';
-  
+
   return {
     title: dict.seo.title,
     description: dict.seo.description,
     keywords: dict.seo.keywords,
     metadataBase: new URL(baseUrl),
+    verification: {
+      google: process.env.GOOGLE_SITE_VERIFICATION || "",
+    },
     icons: {
       icon: '/logo.png',
       apple: '/logo.png',
